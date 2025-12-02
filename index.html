@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="./emgs/favicon.png" />
+    <title>What's For Dinner</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="./bootstrap-5.3.8-dist/css/bootstrap-grid.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="logo-area">
+        <div class="logo-icon-circle">
+          <i class="fas fa-utensils"></i>
+        </div>
+        <div class="logo-text">
+          <h1 class="title">What's For Dinner</h1>
+          <p class="subtitle">Your daily meal inspiration</p>
+        </div>
+      </div>
+
+      <nav class="navigation-icons">
+        <a href="#" class="nav-icon" aria-label="Bookmarked">
+          <i class="fas fa-bookmark"></i>
+        </a>
+        <a href="#" class="nav-icon" aria-label="Timer">
+          <i class="far fa-clock"></i>
+        </a>
+        <a href="#" class="nav-icon" aria-label="Settings 1">
+          <i class="fas fa-cog"></i>
+        </a>
+      </nav>
+
+      <div class="profile-area">
+        <img
+          src="./emgs/avatar-1-CwUcGkzI.jpg"
+          alt="User Profile"
+          class="profile-avatar"
+        />
+      </div>
+    </header>
+    <div class="recipe-wrap position-relative">
+      <div class="left-panel">
+        <div class="rating-badge" id="ratingBadge">
+          <i class="fa-solid fa-star"></i> <span id="ratingValue">4.8</span>
+          <small style="color: #7a7a7a">(356 reviews)</small>
+        </div>
+        <img id="heroImg" src="./emgs/images (1).jpg" alt="recipe image" />
+
+        <div class="meta-box">
+          <div class="meta-item">
+            <i
+              class="fa-regular fa-clock text-warning"
+              style="font-size: 20px"
+            ></i>
+            <small class="text-muted">Prep Time</small>
+            <strong id="prepTime">10 min</strong>
+          </div>
+          <div class="meta-item">
+            <i class="fa-solid fa-fire text-danger" style="font-size: 20px"></i>
+            <small class="text-muted">Cook Time</small>
+            <strong id="cookTime">15 min</strong>
+          </div>
+          <div class="meta-item">
+            <i
+              class="fa-solid fa-user-group text-primary"
+              style="font-size: 20px"
+            ></i>
+            <small class="text-muted">Servings</small>
+            <strong id="servings">2 people</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-panel position-relative">
+        <div class="icons-top" role="toolbar">
+          <button class="top-icon" id="bookmarkBtn">
+            <i class="fa-regular fa-bookmark"></i>
+          </button>
+          <button class="top-icon" id="shareBtn">
+            <i class="fa-solid fa-share-nodes"></i>
+          </button>
+        </div>
+
+        <div class="tags" id="tagsWrap"></div>
+
+        <div class="title" id="recipeTitle">Shrimp Scampi</div>
+        <div class="subtitle" id="recipeSub">
+          Garlicky shrimp in white wine butter sauce
+        </div>
+
+        <div id="extendedNotice" style="display: none" class="notice">
+          <i
+            class="fa-solid fa-triangle-exclamation"
+            style="font-size: 20px"
+          ></i>
+          <div>
+            <strong>Extended Preparation Time</strong>
+            <div style="font-size: 13px; color: #e70b0b">
+              This recipe requires more than 45 minutes to prepare. Plan
+              accordingly!
+            </div>
+          </div>
+        </div>
+
+        <!-- tab -->
+        <div class="tabs" role="tablist">
+          <button class="active" data-tab="ingredients">
+            <i class="fa-solid fa-list"></i> Ingredients
+          </button>
+        </div>
+
+        <div id="tabContent">
+          <div id="ingredients" class="ingredients-panel"></div>
+
+          <div
+            id="instructions"
+            class="ingredients-panel"
+            style="display: none"
+          >
+            <ol id="instList"></ol>
+          </div>
+
+          <div id="nutrition" class="ingredients-panel" style="display: none">
+            <p id="nutritionText"></p>
+          </div>
+
+          <div id="tips" class="ingredients-panel" style="display: none">
+            <p id="tipsText"></p>
+          </div>
+        </div>
+
+        <button class="try-btn" id="tryBtn">
+          <i class="fa-solid fa-arrow-rotate-right"></i> Try Another Recipe
+        </button>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="./index.js"></script>
+  </body>
+</html>
